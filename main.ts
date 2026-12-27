@@ -5,7 +5,7 @@ import { BPS, runBars, type BarsState, type OrderInput } from './vendor/makefun-
 
 const DIP_RET12 = -0.03;      // 12-bar drop that counts as a dip
 const DIP_RET3_MIN = -0.03;   // but not still in freefall
-const DIP_SIZE_BPS = 2400n;   // 18% of equity per dip (cap is 25%)
+const DIP_SIZE_BPS = 2400n;   // 24% of equity per dip (cap is 25%)
 const BASKET_SIZE_BPS = 900n; // 9% each when breadth confirms a rally
 const TAKE_PROFIT = 0.08;
 const STOP = -0.05;
